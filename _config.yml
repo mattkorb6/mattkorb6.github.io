@@ -29,7 +29,7 @@ repository               : "mattkorb6/mattkorb6.github.io"  # -> "yourusername/y
 title                    : "Matthew Korbin's Portfolio" # the name shown in the maroon header bar and browser tab
 author:
   name     : "Matthew Korbin"
-  avatar   : "/images/bio-photo.jpg"
+  avatar   : "images/Screen Shot 2025-09-03 at 4.07.14 PM.png"
   bio      : "A Senior at Virginia Tech, majoring in Communications with two minors in Professional Sales and Organizational Leadership."
   location : "Blacksburg, VA"
   email    : "matthewk27@vt.edu"
