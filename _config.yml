@@ -26,16 +26,16 @@ description              : >
 url                      : "https://mattkorb6.github.io"            # -> "https://yourusername.github.io"
 baseurl                  : ""         # -> ""
 repository               : "mattkorb6/mattkorb6.github.io"  # -> "yourusername/yourusername.github.io"
-title                    : "Robin Hokie's Portfolio" # the name shown in the maroon header bar and browser tab
+title                    : "Matthew Korbin's Portfolio" # the name shown in the maroon header bar and browser tab
 author:
-  name     : "Robin Hokie"
+  name     : "Matthew Korbin"
   avatar   : "/images/bio-photo.jpg"
-  bio      : "Senior, School of Communication, Virginia Tech. Interested in how human communicators build meaning in AI-mediated environments."
+  bio      : "A Senior at Virginia Tech, majoring in Communications with two minors in Professional Sales and Organizational Leadership."
   location : "Blacksburg, VA"
-  email    : "robin.hokie@vt.edu"
-  github   : "robinhokie"    # username only, no URL — set blank to hide
-  instagram: "robinhokie"    # username only, no URL — set blank to hide
-  linkedin : "robinhokie"    # username only, no URL — set blank to hide
+  email    : "matthewk27@vt.edu"
+  github   : "mattkorb6"    # username only, no URL — set blank to hide
+  instagram: ""    # username only, no URL — set blank to hide
+  linkedin : "Matthew Korbin"    # username only, no URL — set blank to hide
 # ============================================================
 # END EDIT ZONE
 # Academicpages config continues below this point.
