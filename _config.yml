@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title_separator          : "-"
 name                     : "Matthew Korbin: Communication Portfolio"
 description              : >
-  Professional portfolio for Robin Hokie, School of Communication,
+  Professional portfolio for Matthew Korbin, School of Communication,
   Virginia Tech, including work from CMST 4714: The Human Communicator in an
   Era of AI.
 
@@ -35,7 +35,7 @@ author:
   email    : "matthewk27@vt.edu"
   github   : "mattkorb6"    # username only, no URL — set blank to hide
   instagram: ""    # username only, no URL — set blank to hide
-  linkedin : "Matthew Korbin"    # username only, no URL — set blank to hide
+  linkedin : "matthew-korbin"    # username only, no URL — set blank to hide
 # ============================================================
 # END EDIT ZONE
 # Academicpages config continues below this point.
