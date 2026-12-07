@@ -16,4 +16,4 @@ date: 2026-08-15
 
 **Reflection:** Standing in front of people who didn't know AEI taught me how to start a conversation and earn trust quickly. I learned that good sales starts with listening, and that follow-up is what turns a conversation into a relationship.
 
-![Representing AEI at the ICSC Conference](/images/icsc-conference.jpg)
+! files/AEI.jpg
