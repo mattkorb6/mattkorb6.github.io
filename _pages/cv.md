@@ -16,47 +16,49 @@ redirect_from:
 
 ## Education
 
-**Virginia Tech**, Blacksburg, VA
-B.A. in Communication, expected May 2027
-Concentration: Strategic Communication and Digital Media
-Minor: Tech for Humanity
+Matthew Korbin
+matt.korb6@gmail.com  |  781-392-8216  |  Weston, MA 02493  |  linkedin.com/in/matthew-korbin
 
-## Professional Experience
+EDUCATION
 
-**Content Coordinator** — Blacksburg Housing Equity Coalition (2024–present)
-- Write and edit community newsletters, grant narratives, and social media content
-- Developed plain-language guide to housing assistance programs (2,400 words,
-  translated into Spanish with assistance from bilingual staff)
-- Introduced an editorial workflow for AI-assisted drafting with disclosure standards
+Virginia Polytechnic Institute and State University  |  Blacksburg, VA	           August 2023 - May 2027
+Major: Communications, College of Liberal Arts & Human Sciences 
+Double Minor: Professional Sales & Organizational Leadership - Pamplin College of Business
+Study Abroad: Marine Biology, Maymester on the Italian Coast - CIS Abroad
 
-**Content Writing Intern** — Roanoke Valley Marketing Group (Summer 2024)
-- Drafted web copy, email campaigns, and blog posts for six regional clients
-- Participated in agency-wide transition to AI drafting tools; contributed to internal
-  style guide update addressing AI-generated content review
+WORK EXPERIENCE
 
-## Skills
+Full Turn Nutrition (Startup) |  Co-Founder & Head of Sales  |  New England	     June 2025 - Present
 
-- Writing and editing for multiple registers and audiences
-- Markdown, GitHub Pages, basic HTML
-- APA and AP style
-- HokieAI, ChatGPT (disclosure-compliant use)
-- Spanish (conversational)
+Built the outbound sales operation from scratch, targeting 70+ golf and country clubs across New England and generating $6,500+ in revenue in the first two months
+Ran 50+ in-person club visits across New England, building relationships and converting drop-in pitches into 4 wholesale accounts
+Developed and negotiated wholesale pricing, achieving a 45% discount structure at a $2.25 cost with a $4.49 MSRP
 
-## Coursework Represented in This Portfolio
+AEI Consultants  |  Sales & Marketing Intern  |  Boston, MA		         June 2026 - August 2026
 
-- CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- CMST 4544: Public Relations Campaigns (Junior, Spring 2026)
-- CMST 3614: Organizational Communication (Junior, Fall 2025)
-- CMST 3054: Digital Media Writing (Sophomore, Fall 2024)
-- CMST 2074: Interpersonal Communication (Freshman, Spring 2024)
-- CMST 1016: Introduction to Public Speaking (Freshman, Fall 2023)
+Managed and maintained 500+ client contacts and 100+ self-created proposals in Microsoft Dynamics CRM, ensuring accurate pipeline tracking and follow-ups across the sales team
+Joined client meetings focused on upselling and cross-selling existing accounts, gaining direct exposure to enterprise-level relationship management and client retention strategies
+Represented AEI at the ICSC Conference, engaging 25+ prospects at the company booth, qualifying inbound leads, and articulating the firm's service offerings to industry contacts
+Researched and wrote in-depth synopses on 75+ companies for senior leadership to evaluate
 
-## Additional Relevant Coursework
+Carrington Homes  |  Project Manager Assistant Intern  |  Purcellville, VA   June 2024 - August 2024
 
-- CMST 3224: Communication Theory
-- ENGL 2024: AI and Writing
-- PHIL 1404: Ethics and Technology
+Supported residential project manager overseeing construction of 8+ new homes, conducting regular job site visits to monitor progress and ensure timelines were met
+Managed communication between 5 subcontractors and the lead project manager, serving as the primary point of contact to ensure project efficiency and accountability
+Tracked project documentation and handled cross-functional administrative tasks across 8+ simultaneous builds
+EXTRACURRICULAR ACTIVITIES
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->
-<!-- ============================================================ -->
+Tau Kappa Epsilon Fraternity — Virginia Tech  |  President		                           2025 - Present
+Leadership: President (2025 - Present)  ·  Secretary (2024 - 2025)  ·  Rush Committee (2024 - 2027)  ·  Philanthropy Committee (2024 - 2027)  ·  Co-President of Event Planning (2024 - 2025)  
+Led a 179 member organization, overseeing strategic planning, operations, recruitment, and member development - grew membership by 34% (133 to 179 members)
+Managed a $300,000 annual budget, supervising financial planning and event funding
+Planned and executed a one week-long St. Jude philanthropy campaign raising $288,000+ - surpassing the chapter's own prior national record of $267,933 (2025), making TKE Virginia Tech the #1 fundraising chapter of any fraternity in the country (featured: fsl.vt.edu)
+Earned Top TKE Chapter Award 2026, Platinum Chapter at Virginia Tech (highest honor), and Philanthropic Excellence Chapter of the Year Award 2026
+
+CERTIFICATIONS
+
+HubSpot Inbound Sales  |  LinkedIn Sales Navigator Essentials
+
+INTERESTS & HOBBIES
+
+Standup Comedy  |  Cooking  |  Card Collecting  |  Fantasy Football  |  Golf  |  Pickup Sports
