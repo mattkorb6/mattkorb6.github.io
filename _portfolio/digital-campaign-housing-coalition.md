@@ -16,3 +16,4 @@ date: 2026-11-10
 **Outcome:** The theory was too thin and that the proposal needed more on Eco, Foucault, and "intentio algorithmi," plus a memo format. I used that feedback to strengthen the paper's plan and tie it to my primer.
 
 **Reflection:** Feedback showed me where my argument was weak. A good argument needs a strong theory underneath it.
+files/Proposal - Matthew Korbin (1).pdf
