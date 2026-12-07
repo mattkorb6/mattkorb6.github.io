@@ -1,62 +1,19 @@
----
-title: "Conflict Style Analysis: A Case Study from My First Campus Job"
-excerpt: "An applied paper analyzing a real workplace conflict through interpersonal communication theory."
+title: "AEI Consultants Internship: Representing the Firm at ICSC"
+excerpt: "Represented AEI at an industry conference and spoke with 25+ prospects, while managing client contacts and proposals as a summer intern."
 collection: portfolio
-course: "CMST 2074: Interpersonal Communication"
-term: "Spring 2024"
-date: 2024-04-15
+organization: "AEI Consultants"
+term: "Summer 2026"
+date: 2026-08-15
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN PROJECT CONTENT.                               -->
-<!-- ============================================================ -->
+**Context:** I interned at AEI Consultants in Boston in Summer 2026. One of my biggest responsibilities was representing the firm at the ICSC Conference.
 
-**Assignment:** Applied Conflict Style Analysis (1,500 words)
-**Submitted:** April 15, 2024
-**Audience:** Course instructor and peer reviewers
+**My role:** At ICSC, I spoke on behalf of AEI with more than 25 prospects. I introduced the firm, listened to what each person needed, and followed up after the event. Back in the office, I managed 500+ client contacts and 100+ proposals in Microsoft Dynamics CRM, joined upsell and cross-sell client meetings, and wrote research summaries on 75+ companies for senior leadership.
 
----
+**Purpose:** Find new business for AEI, keep client records organized, and support the sales team.
 
-## Summary
+**Outcome:** 25+ new prospect conversations from the conference, a cleaner pipeline of contacts and proposals, and company research the leadership team used.
 
-For this assignment I analyzed a real conflict from my first campus job, in the
-dining hall, between myself and a shift lead over how closing-shift tasks were being
-divided. Using the dual-concerns model of conflict styles (competing, avoiding,
-accommodating, compromising, collaborating), I traced how my own default style
-—avoiding, because I was new and didn't want to seem difficult—actually prolonged the
-conflict rather than resolving it.
+**Reflection:** Standing in front of people who didn't know AEI taught me how to start a conversation and earn trust quickly. I learned that good sales starts with listening, and that follow-up is what turns a conversation into a relationship.
 
-The paper walks through three stages:
-
-1. **What happened.** A factual account of two closing shifts where task division felt
-   unequal, and how each of us communicated (or failed to communicate) about it.
-2. **Style diagnosis.** I identified my own avoiding style and my shift lead's
-   competing style, and explained — using course concepts on power and relational
-   history — why those two styles combined to escalate rather than resolve the issue.
-3. **What collaborating would have looked like.** A rewritten version of the
-   conversation I should have had in week one, applying active listening and
-   interest-based (not position-based) framing.
-
-## Key concept applied
-
-The paper leans on the distinction between **content conflict** (the actual task
-division) and **relationship conflict** (what the disagreement implied about respect
-and standing on the team) — a distinction I had not had language for before this
-course, despite having lived through plenty of both kinds of conflict already.
-
----
-
-**Reflection** *(added for portfolio)*
-
-This is the first paper in my coursework where I analyzed my own communication
-behavior instead of someone else's. It felt uncomfortable to write "I avoided this
-conflict and made it worse" in an assignment I was being graded on. But it's also the
-first time I understood that communication theory isn't just descriptive — it gives you
-a vocabulary for your own patterns, which is the precondition for changing them. I use
-that same self-diagnostic habit now when I look at my own drafts in CMST 4714, asking
-what intention I actually had versus what a reader would reasonably decode.
-
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+![Representing AEI at the ICSC Conference](/images/icsc-conference.jpg)
